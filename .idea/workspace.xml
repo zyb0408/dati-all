@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9ca2560e-4aea-4d52-88f6-f01dd1881512" name="Changes" comment="多租户 增加翻书动画效果" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/backend" />
+    <option name="ROOT_SYNC" value="SYNC" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "zyb0408"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/zyb0408/dati.git",
+    "accountId": "8c4cf032-15b9-4fc2-be98-30e495ea8c0f"
+  }
+}]]></component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="33doY3KZXXWxtMVueTuCntnNHRw" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.Test.executor": "Run",
+    "Maven.backend [package].executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.DatiApplication.executor": "Debug",
+    "database.data.extractors.current.export.id": "SQL Inserts",
+    "git-widget-placeholder": "duozuhu",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/huaihe/Desktop/code/java/dati",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Artifacts",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "Code Search",
+    "ts.external.directory.path": "/Applications/IntelliJ IDEA.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ],
+    "com.intellij.ide.scratch.LRUPopupBuilder$1/": [
+      "MySQL"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="DatiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="backend" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.question.dati.DatiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SQLScriptSettings">
+    <option name="matrix">
+      <map>
+        <entry key="MYSQL.CreateComplete" value="CreateIfNotExists=1" />
+      </map>
+    </option>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-39b83d9b5494-intellij.indexing.shared.core-IU-241.18034.62" />
+        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-IU-241.18034.62" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9ca2560e-4aea-4d52-88f6-f01dd1881512" name="Changes" comment="" />
+      <created>1759656353742</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759656353742</updated>
+      <workItem from="1759656354812" duration="15785000" />
+      <workItem from="1759672172929" duration="433000" />
+      <workItem from="1759672612859" duration="94000" />
+      <workItem from="1759672747813" duration="13000" />
+      <workItem from="1759672775594" duration="157000" />
+      <workItem from="1759676227766" duration="93978000" />
+      <workItem from="1760255453133" duration="11441000" />
+      <workItem from="1760281707111" duration="1272000" />
+      <workItem from="1760366160151" duration="12000" />
+      <workItem from="1760802524016" duration="20494000" />
+    </task>
+    <task id="LOCAL-00037" summary="多租户第2步 管理员后台判断">
+      <option name="closed" value="true" />
+      <created>1759743760820</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1759743760820</updated>
+    </task>
+    <task id="LOCAL-00038" summary="多租户第2步 新增用户的学科管理和题目管理">
+      <option name="closed" value="true" />
+      <created>1759750818094</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1759750818094</updated>
+    </task>
+    <task id="LOCAL-00039" summary="多租户第2步 普通用户和管理员用户登录后展示页面不一样">
+      <option name="closed" value="true" />
+      <created>1759751557309</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1759751557309</updated>
+    </task>
+    <task id="LOCAL-00040" summary="多租户第2步 普通用户和管理员用户修改用户密码">
+      <option name="closed" value="true" />
+      <created>1759751980542</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1759751980542</updated>
+    </task>
+    <task id="LOCAL-00041" summary="多租户第2步 普通用户界面看不到个人信息">
+      <option name="closed" value="true" />
+      <created>1759754553495</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1759754553495</updated>
+    </task>
+    <task id="LOCAL-00042" summary="多租户 普通用户界面批量上传题目">
+      <option name="closed" value="true" />
+      <created>1759755748255</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1759755748255</updated>
+    </task>
+    <task id="LOCAL-00043" summary="多租户 普通用户界面批量上传题目">
+      <option name="closed" value="true" />
+      <created>1759756763813</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1759756763813</updated>
+    </task>
+    <task id="LOCAL-00044" summary="多租户 限制只允许一个用户登录">
+      <option name="closed" value="true" />
+      <created>1759767585026</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1759767585026</updated>
+    </task>
+    <task id="LOCAL-00045" summary="多租户 限制只允许一个用户登录，300秒检查一次登录状态">
+      <option name="closed" value="true" />
+      <created>1759768570291</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1759768570291</updated>
+    </task>
+    <task id="LOCAL-00046" summary="多租户 限制只允许一个用户登录，300秒检查一次登录状态">
+      <option name="closed" value="true" />
+      <created>1759807232373</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1759807232373</updated>
+    </task>
+    <task id="LOCAL-00047" summary="多租户 管理员上传 无法获取当前用户信息">
+      <option name="closed" value="true" />
+      <created>1759831483354</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1759831483354</updated>
+    </task>
+    <task id="LOCAL-00048" summary="多租户 管理员上传 OK">
+      <option name="closed" value="true" />
+      <created>1759832061260</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1759832061260</updated>
+    </task>
+    <task id="LOCAL-00049" summary="多租户 增加已答和未答">
+      <option name="closed" value="true" />
+      <created>1759838800321</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1759838800321</updated>
+    </task>
+    <task id="LOCAL-00050" summary="多租户 增加已答和未答，颜色">
+      <option name="closed" value="true" />
+      <created>1759839119244</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1759839119244</updated>
+    </task>
+    <task id="LOCAL-00051" summary="多租户 我的题目页面OJK">
+      <option name="closed" value="true" />
+      <created>1759840486752</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1759840486752</updated>
+    </task>
+    <task id="LOCAL-00052" summary="多租户 普通用户最多创建5个科目，每个科目最多创建1000题">
+      <option name="closed" value="true" />
+      <created>1759840637207</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1759840637207</updated>
+    </task>
+    <task id="LOCAL-00053" summary="多租户 普通用户最多创建5个科目，最多创建5000题">
+      <option name="closed" value="true" />
+      <created>1759840689749</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1759840689749</updated>
+    </task>
+    <task id="LOCAL-00054" summary="多租户 普通用户管理学科">
+      <option name="closed" value="true" />
+      <created>1760159232375</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1760159232375</updated>
+    </task>
+    <task id="LOCAL-00055" summary="多租户 普通用户管理学科修正为答题数量">
+      <option name="closed" value="true" />
+      <created>1760161017346</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1760161017346</updated>
+    </task>
+    <task id="LOCAL-00056" summary="多租户 普通用户无题目答题时候，不可以点击答题按钮">
+      <option name="closed" value="true" />
+      <created>1760161402657</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1760161402657</updated>
+    </task>
+    <task id="LOCAL-00057" summary="多租户 普通用户显示未答题">
+      <option name="closed" value="true" />
+      <created>1760165854572</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1760165854572</updated>
+    </task>
+    <task id="LOCAL-00058" summary="多租户 没有题目弹窗提示">
+      <option name="closed" value="true" />
+      <created>1760167092075</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1760167092076</updated>
+    </task>
+    <task id="LOCAL-00059" summary="多租户 批量重置题目为未答题">
+      <option name="closed" value="true" />
+      <created>1760168736165</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1760168736165</updated>
+    </task>
+    <task id="LOCAL-00060" summary="多租户 批量删除">
+      <option name="closed" value="true" />
+      <created>1760169173579</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1760169173579</updated>
+    </task>
+    <task id="LOCAL-00061" summary="多租户 回答问题的时候给出弹窗结果">
+      <option name="closed" value="true" />
+      <created>1760169811831</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1760169811831</updated>
+    </task>
+    <task id="LOCAL-00062" summary="多租户 提示弹窗">
+      <option name="closed" value="true" />
+      <created>1760170080368</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1760170080368</updated>
+    </task>
+    <task id="LOCAL-00063" summary="多租户 修改系统名称">
+      <option name="closed" value="true" />
+      <created>1760170333121</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1760170333121</updated>
+    </task>
+    <task id="LOCAL-00064" summary="多租户 增加数据库中的学科表的主键">
+      <option name="closed" value="true" />
+      <created>1760171038079</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1760171038079</updated>
+    </task>
+    <task id="LOCAL-00065" summary="多租户 新增使用手册">
+      <option name="closed" value="true" />
+      <created>1760180018206</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1760180018206</updated>
+    </task>
+    <task id="LOCAL-00066" summary="多租户 修改学科数量限制和题目数量限制">
+      <option name="closed" value="true" />
+      <created>1760181367678</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1760181367678</updated>
+    </task>
+    <task id="LOCAL-00067" summary="多租户 增加了学科标签">
+      <option name="closed" value="true" />
+      <created>1760185652388</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1760185652388</updated>
+    </task>
+    <task id="LOCAL-00068" summary="多租户 增加了答题统计">
+      <option name="closed" value="true" />
+      <created>1760187605427</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1760187605427</updated>
+    </task>
+    <task id="LOCAL-00069" summary="多租户 重置答题统计">
+      <option name="closed" value="true" />
+      <created>1760190048756</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1760190048756</updated>
+    </task>
+    <task id="LOCAL-00070" summary="多租户 退出按钮增加样式">
+      <option name="closed" value="true" />
+      <created>1760190854087</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1760190854087</updated>
+    </task>
+    <task id="LOCAL-00071" summary="多租户 降低头部高度">
+      <option name="closed" value="true" />
+      <created>1760191356805</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1760191356805</updated>
+    </task>
+    <task id="LOCAL-00072" summary="多租户 学科页面增加悬停音效">
+      <option name="closed" value="true" />
+      <created>1760191587311</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1760191587311</updated>
+    </task>
+    <task id="LOCAL-00073" summary="多租户 题目页面增加音效">
+      <option name="closed" value="true" />
+      <created>1760191852035</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1760191852035</updated>
+    </task>
+    <task id="LOCAL-00074" summary="多租户 增加切换音效">
+      <option name="closed" value="true" />
+      <created>1760192060010</created>
+      <option name="number" value="00074" />
+      <option name="presentableId" value="LOCAL-00074" />
+      <option name="project" value="LOCAL" />
+      <updated>1760192060010</updated>
+    </task>
+    <task id="LOCAL-00075" summary="多租户 增加首页切换特效">
+      <option name="closed" value="true" />
+      <created>1760192441050</created>
+      <option name="number" value="00075" />
+      <option name="presentableId" value="LOCAL-00075" />
+      <option name="project" value="LOCAL" />
+      <updated>1760192441050</updated>
+    </task>
+    <task id="LOCAL-00076" summary="多租户  修改为灵活配置的IP">
+      <option name="closed" value="true" />
+      <created>1760193403682</created>
+      <option name="number" value="00076" />
+      <option name="presentableId" value="LOCAL-00076" />
+      <option name="project" value="LOCAL" />
+      <updated>1760193403682</updated>
+    </task>
+    <task id="LOCAL-00077" summary="多租户  SQL">
+      <option name="closed" value="true" />
+      <created>1760241334993</created>
+      <option name="number" value="00077" />
+      <option name="presentableId" value="LOCAL-00077" />
+      <option name="project" value="LOCAL" />
+      <updated>1760241334993</updated>
+    </task>
+    <task id="LOCAL-00078" summary="多租户  docker 支持">
+      <option name="closed" value="true" />
+      <created>1760254140649</created>
+      <option name="number" value="00078" />
+      <option name="presentableId" value="LOCAL-00078" />
+      <option name="project" value="LOCAL" />
+      <updated>1760254140649</updated>
+    </task>
+    <task id="LOCAL-00079" summary="多租户  docker compose up -d">
+      <option name="closed" value="true" />
+      <created>1760260534124</created>
+      <option name="number" value="00079" />
+      <option name="presentableId" value="LOCAL-00079" />
+      <option name="project" value="LOCAL" />
+      <updated>1760260534124</updated>
+    </task>
+    <task id="LOCAL-00080" summary="多租户  docker compose up -d">
+      <option name="closed" value="true" />
+      <created>1760265280538</created>
+      <option name="number" value="00080" />
+      <option name="presentableId" value="LOCAL-00080" />
+      <option name="project" value="LOCAL" />
+      <updated>1760265280538</updated>
+    </task>
+    <task id="LOCAL-00081" summary="多租户  设定字号为28">
+      <option name="closed" value="true" />
+      <created>1760803418553</created>
+      <option name="number" value="00081" />
+      <option name="presentableId" value="LOCAL-00081" />
+      <option name="project" value="LOCAL" />
+      <updated>1760803418553</updated>
+    </task>
+    <task id="LOCAL-00082" summary="多租户  绑定快捷键">
+      <option name="closed" value="true" />
+      <created>1760803905763</created>
+      <option name="number" value="00082" />
+      <option name="presentableId" value="LOCAL-00082" />
+      <option name="project" value="LOCAL" />
+      <updated>1760803905763</updated>
+    </task>
+    <task id="LOCAL-00083" summary="多租户  绑定快捷键">
+      <option name="closed" value="true" />
+      <created>1760806506241</created>
+      <option name="number" value="00083" />
+      <option name="presentableId" value="LOCAL-00083" />
+      <option name="project" value="LOCAL" />
+      <updated>1760806506241</updated>
+    </task>
+    <task id="LOCAL-00084" summary="多租户 可以移动题目">
+      <option name="closed" value="true" />
+      <created>1760957454129</created>
+      <option name="number" value="00084" />
+      <option name="presentableId" value="LOCAL-00084" />
+      <option name="project" value="LOCAL" />
+      <updated>1760957454129</updated>
+    </task>
+    <task id="LOCAL-00085" summary="多租户 增加翻书动画效果">
+      <option name="closed" value="true" />
+      <created>1760959410397</created>
+      <option name="number" value="00085" />
+      <option name="presentableId" value="LOCAL-00085" />
+      <option name="project" value="LOCAL" />
+      <updated>1760959410397</updated>
+    </task>
+    <option name="localTasksCounter" value="86" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="RECENT_FILTERS">
+      <map>
+        <entry key="Branch">
+          <value>
+            <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="duozuhu" />
+                </option>
+              </RecentGroup>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="duozuhu" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="多租户 批量重置题目为未答题" />
+    <MESSAGE value="多租户 批量删除" />
+    <MESSAGE value="多租户 回答问题的时候给出弹窗结果" />
+    <MESSAGE value="多租户 提示弹窗" />
+    <MESSAGE value="多租户 修改系统名称" />
+    <MESSAGE value="多租户 增加数据库中的学科表的主键" />
+    <MESSAGE value="多租户 新增使用手册" />
+    <MESSAGE value="多租户 修改学科数量限制和题目数量限制" />
+    <MESSAGE value="多租户 增加了学科标签" />
+    <MESSAGE value="多租户 增加了答题统计" />
+    <MESSAGE value="多租户 重置答题统计" />
+    <MESSAGE value="多租户 退出按钮增加样式" />
+    <MESSAGE value="多租户 降低头部高度" />
+    <MESSAGE value="多租户 学科页面增加悬停音效" />
+    <MESSAGE value="多租户 题目页面增加音效" />
+    <MESSAGE value="多租户 增加切换音效" />
+    <MESSAGE value="多租户 增加首页切换特效" />
+    <MESSAGE value="多租户  修改为灵活配置的IP" />
+    <MESSAGE value="多租户  SQL" />
+    <MESSAGE value="多租户  docker 支持" />
+    <MESSAGE value="多租户  docker compose up -d" />
+    <MESSAGE value="多租户  设定字号为28" />
+    <MESSAGE value="多租户  绑定快捷键" />
+    <MESSAGE value="多租户 可以移动题目" />
+    <MESSAGE value="多租户 增加翻书动画效果" />
+    <option name="LAST_COMMIT_MESSAGE" value="多租户 增加翻书动画效果" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/backend/src/main/java/com/question/dati/controller/AuthController.java</url>
+          <line>134</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

@@ -1,0 +1,6 @@
+target/
+.git
+.gitignore
+README.md
+# 注释掉下面这一行，因为我们需要这个文件来构建项目
+#.mvn/wrapper/maven-wrapper.properties

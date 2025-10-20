@@ -1,0 +1,51 @@
+version: '3.8'
+
+services:
+  backend:
+    image: your-registry.com/dati-backend:latest  # 使用预构建的镜像
+    container_name: dati-backend
+    ports:
+      - "8082:8082"
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:mysql://mysql:3306/answer_system?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+      - SPRING_DATASOURCE_USERNAME=dati_app
+      - SPRING_DATASOURCE_PASSWORD=Zyb6566103
+    depends_on:
+      - mysql
+    networks:
+      - dati-network
+
+  frontend:
+    image: your-registry.com/dati-frontend:latest  # 使用预构建的镜像
+    container_name: dati-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - dati-network
+
+  mysql:
+    image: mysql:8.0
+    container_name: dati-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: Zyb6566103
+      MYSQL_DATABASE: answer_system
+      MYSQL_USER: dati_app
+      MYSQL_PASSWORD: Zyb6566103
+      MYSQL_ROOT_HOST: '%'
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./init-scripts:/docker-entrypoint-initdb.d
+      - ./mysql-config.cnf:/etc/mysql/conf.d/mysql-config.cnf
+    networks:
+      - dati-network
+
+volumes:
+  mysql-data:
+
+networks:
+  dati-network:
+    driver: bridge

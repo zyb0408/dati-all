@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.question.dati.mapper.UserSessionMapper">
+    
+    <select id="findActiveSessionByUserId" resultType="com.question.dati.entity.UserSession">
+        SELECT * FROM user_session 
+        WHERE user_id = #{userId} AND is_active = 1
+        LIMIT 1
+    </select>
+    
+    <update id="updateByUserIdAndSessionId">
+        UPDATE user_session 
+        SET is_active = #{isActive}
+        WHERE user_id = #{userId} AND session_id = #{sessionId}
+    </update>
+    
+</mapper>
